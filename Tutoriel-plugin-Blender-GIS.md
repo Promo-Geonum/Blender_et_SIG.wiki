@@ -109,7 +109,7 @@ On sélectionne ensuite tous les toits : dans l’onglet _Select_ -->_Select Sim
 <img src="https://user-images.githubusercontent.com/57370094/102357277-771a3e00-3fae-11eb-80ec-d92e2721d2c4.PNG" width="200">
 <div align=center>Figure 15 : Sélection des toits</div></div>
 
-Dans le panneau de droite, on clique sur le pictogramme avec un terre rouge. C’est l’onglet d’édition de matériaux. Grace au bouton **+** on ajoute deux matériaux. Pour chaque nouveau matériau on clique sur « **New… **». On renomme le second en « toits » par un double clique. 
+Dans le panneau de droite, on clique sur le pictogramme avec un terre rouge. C’est l’onglet d’édition de matériaux. Grace au bouton **+** on ajoute deux matériaux. Pour chaque nouveau matériau on clique sur « **New… ** ». On renomme le second en « toits » par un double clique. 
 Avec la sélection des toits active, on sélectionne le matériau toit et on clique sur « **Assign** » ce qui va permettre d’assigner cette matière a cette sélection. 
 <div align=center>
 <img src="https://user-images.githubusercontent.com/57370094/102357265-7386b700-3fae-11eb-990e-56ff33bcce41.PNG" width="200">
@@ -166,4 +166,4 @@ Les toits possèdent maintenant la texture de l’image Google drapée.
 
 <div align=center>
 <img src="https://user-images.githubusercontent.com/57370094/102357246-6d90d600-3fae-11eb-9478-e48e48d8ba10.PNG" width="800"></div>
-<div>Figure 24 : Résultat final</div>
+<div align=center>Figure 24 : Résultat final</div></div>
