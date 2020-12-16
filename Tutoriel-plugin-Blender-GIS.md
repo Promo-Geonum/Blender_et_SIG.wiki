@@ -11,7 +11,7 @@ Enregistrer le sur votre ordinateur à l’emplacement de votre choix.
 ## Ajout du plugin sous Blender 
 Ouvrez Blender, puis dans le menu _Edit_ -->_Preferences…_ -->_Add-ons_. 
 
-Cliquer sur le bouton d’installation d’un nouveau plugin. 
+Cliquer sur le bouton d’installation d’un nouveau plugin. ![install](https://user-images.githubusercontent.com/57370094/102355645-72ed2100-3fac-11eb-9b77-0163c84aa905.PNG)
 
 Dans ce menu, rechercher l’emplacement du fichier ZIP BlenderGIS télécharger précédemment. Sélectionner le fichier ZIP, puis cliquer sur : 
 Ensuite n’oubliez pas d’activer le plugin en le cochant : 
