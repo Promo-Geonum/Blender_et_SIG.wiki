@@ -62,14 +62,14 @@ Sur cette page recherchez google maps. Dans google maps, choisissez le lieu qui 
 Passez en mode 3D, et orientez la vue. Dans notre exemple, je choisi le château de Carcassonne.
 
 
-<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357357-813c3c80-3fae-11eb-8046-c5ff664b6181.jpeg"></div>
+<div align=center><img width="800" alt="img5" src="https://user-images.githubusercontent.com/57360765/102357357-813c3c80-3fae-11eb-8046-c5ff664b6181.jpeg"></div>
 
 <div align=center>Figure 5 : Vue plongée sur le château de Carcassonne</div>
 
 Retournez dans RenderDoc, et cliquez sur « capture frame immediately ». Remuez un peu votre vue google maps avec le curseur.
 Sauvegardez votre prise de vue 3D en cliquant sur le bouton « save » dans RenderDoc.
 
-<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357374-86998700-3fae-11eb-91f1-38771af2b832.png"></div>
+<div align=center><img width="400" alt="img6" src="https://user-images.githubusercontent.com/57360765/102357374-86998700-3fae-11eb-91f1-38771af2b832.png"></div>
 
 <div align=center>Figure 6 : Sauvegarde de la vue google maps</div>
 
@@ -78,7 +78,7 @@ Ouvrez le ficher dans Blender en faisant : « fichier » --> « importer » --> 
 Le cube présent par défaut dans Blender est supprimable. Cliquez dessus et en appuyez sur la touche supp du clavier.
 Vous devez avoir quelque chose comme ceci :
 
-<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357396-8bf6d180-3fae-11eb-83fd-6faef68d877d.png"></div>
+<div align=center><img width="400" alt="img7" src="https://user-images.githubusercontent.com/57360765/102357396-8bf6d180-3fae-11eb-83fd-6faef68d877d.png"></div>
 
 <div align=center>Figure 7 : Vue 3D du château de Carcassonne</div>
 
