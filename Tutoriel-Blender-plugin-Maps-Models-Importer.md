@@ -78,26 +78,26 @@ Ouvrez le ficher dans Blender en faisant : « fichier » --> « importer » --> 
 Le cube présent par défaut dans Blender est supprimable. Cliquez dessus et en appuyez sur la touche supp du clavier.
 Vous devez avoir quelque chose comme ceci :
 
-<div align=center><img width="400" alt="img7" src="https://user-images.githubusercontent.com/57360765/102357396-8bf6d180-3fae-11eb-83fd-6faef68d877d.png"></div>
+<div align=center><img width="800" alt="img7" src="https://user-images.githubusercontent.com/57360765/102357396-8bf6d180-3fae-11eb-83fd-6faef68d877d.png"></div>
 
 <div align=center>Figure 7 : Vue 3D du château de Carcassonne</div>
 
 Ajoutez la texture de votre capture 3D en cliquant sur « Ombrage de vue ».
 
-<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357408-9022ef00-3fae-11eb-9604-8d0d5bcaaf5f.png"></div>
+<div align=center><img width="800" alt="img8" src="https://user-images.githubusercontent.com/57360765/102357408-9022ef00-3fae-11eb-9604-8d0d5bcaaf5f.png"></div>
 
 <div align=center>Figure 8 : Ajout de la texture</div>
 
 Le résultat doit être le suivant :
 
-<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357427-9749fd00-3fae-11eb-86ca-30b780abf5db.png"></div>
+<div align=center><img width="800" alt="img9" src="https://user-images.githubusercontent.com/57360765/102357427-9749fd00-3fae-11eb-86ca-30b780abf5db.png"></div>
 
 <div align=center>Figure 9 : Vue 3D avec texture</div>
 
 ## Étape 6 : nettoyage de la donnée.
 Notre objet 3D est composé d’un ensemble de petites tuiles non homogènes.
 
-<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357453-9d3fde00-3fae-11eb-9e87-5bc94b4a0581.png"></div>
+<div align=center><img width="400" alt="img10" src="https://user-images.githubusercontent.com/57360765/102357453-9d3fde00-3fae-11eb-9e87-5bc94b4a0581.png"></div>
 
 <div align=center>Figure 10 : Vue 3D tuiles</div>
 
