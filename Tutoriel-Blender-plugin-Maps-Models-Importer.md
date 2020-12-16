@@ -22,7 +22,7 @@ Dans les préférences de Blender, il faut installer le plugin via « éditer »
 
 Une fois installer il faut la cocher le plugin :
 
-<center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357103-4afebd00-3fae-11eb-827c-9b0cc2021bac.png"></center>
+<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357103-4afebd00-3fae-11eb-827c-9b0cc2021bac.png"></div>
 
 ## Étape 3 : créer un raccourci Google chrome paramétré en mode développer.
 
