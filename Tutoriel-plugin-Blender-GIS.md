@@ -40,3 +40,10 @@ Un fois que vous trouvez la zone qui vous intéresse, utiliser le raccourci clav
 Voici le résultat obtenu : 
 <div align=center>
 <img src="https://user-images.githubusercontent.com/57370094/102357320-7bdef200-3fae-11eb-98b6-a0be0f70c126.PNG" width="400"></div>
+
+### Chargement de l’élévation de la carte : 
+Il faut tout d’abord sélectionner le fond de carte, il doit être avec des contours orange.   
+Puis dans _GIS_ --> _Web geodata_ --> _Get elevation SRTM_.  
+<img src="https://user-images.githubusercontent.com/57370094/102357332-7e414c00-3fae-11eb-9df8-9db451d3e4e8.PNG">
+Choisissez ensuite la source de l’élévation. Nous choisirons ici celui par défaut : OpenTopography SRTM 30 m. Cliquer sur OK. 
+Il en résulte que le fond de plan prend la forme de la topographie du terrain. 
