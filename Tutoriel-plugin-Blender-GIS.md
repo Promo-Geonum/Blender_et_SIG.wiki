@@ -44,6 +44,7 @@ Voici le résultat obtenu :
 ### Chargement de l’élévation de la carte : 
 Il faut tout d’abord sélectionner le fond de carte, il doit être avec des contours orange.   
 Puis dans _GIS_ --> _Web geodata_ --> _Get elevation SRTM_.  
-<img src="https://user-images.githubusercontent.com/57370094/102357332-7e414c00-3fae-11eb-9df8-9db451d3e4e8.PNG">
+<img src="https://user-images.githubusercontent.com/57370094/102357332-7e414c00-3fae-11eb-9df8-9db451d3e4e8.PNG" width="200">
 Choisissez ensuite la source de l’élévation. Nous choisirons ici celui par défaut : OpenTopography SRTM 30 m. Cliquer sur OK. 
+<img src="https://user-images.githubusercontent.com/57370094/102357295-78e40180-3fae-11eb-912a-d0ca30c3235f.PNG" width="200">
 Il en résulte que le fond de plan prend la forme de la topographie du terrain. 
