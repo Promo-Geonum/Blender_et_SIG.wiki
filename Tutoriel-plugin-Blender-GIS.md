@@ -7,6 +7,7 @@ GitHub et Lien de téléchargement de BlenderGIS : https://github.com/domlysz/Bl
 ## Téléchargement du plugin 
 Premièrement il vous faut télécharger le fichier ZIP sur le lien ci-dessus. 
 Enregistrer le sur votre ordinateur à l’emplacement de votre choix. 
+![ZIP](https://user-images.githubusercontent.com/57370094/102357920-29520580-3faf-11eb-81e5-56fd274094e7.PNG)
 
 ## Ajout du plugin sous Blender 
 Ouvrez Blender, puis dans le menu _Edit_ -->_Preferences…_ -->_Add-ons_. 
