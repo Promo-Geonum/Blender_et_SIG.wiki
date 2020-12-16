@@ -1,4 +1,4 @@
-# **Tutorial pour récupérer un fond de map3D via GoogleMap et l’importer dans Blender**
+# **Tutoriel pour récupérer un fond de map3D via GoogleMap et l’importer dans Blender**
 
 Maps Models Importer est un plugin Blender qui permet d’importer une vue 3D google maps dans Blender. Dans ce tutoriel, nous verrons comment capturer une vue google maps, l’importer dans Blender et la retravailler pour la rendre propre avant de l’exporter au format FBX.
 
