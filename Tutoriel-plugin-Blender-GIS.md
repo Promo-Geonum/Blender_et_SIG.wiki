@@ -9,7 +9,7 @@ Premièrement il vous faut télécharger le fichier ZIP sur le lien ci-dessus.
 Enregistrer le sur votre ordinateur à l’emplacement de votre choix. 
 
 ## Ajout du plugin sous Blender 
-Ouvrez Blender, puis dans le menu Edit -->_Preferences…_ -->_Add-ons_. 
+Ouvrez Blender, puis dans le menu _Edit_ -->_Preferences…_ -->_Add-ons_. 
 
 Cliquer sur le bouton d’installation d’un nouveau plugin. 
 
@@ -25,7 +25,7 @@ Cliquer sur le nouvel onglet _GIS_ -->_Web geodata_ -->_Basemap_.
 
 On sélectionne ensuite la source de la donnée que nous voulons récupérer ainsi que la couche. Dans ce tutoriel nous laisserons les valeurs par défaut : Source Google, Layer Satellite. 
 
-On zoom ensuite dans le fond de carte sur la zone géographique qui nous intéresse. Ici nous choisirons la ville de Carcassonne. Il est également possible de se rendre sur une zone géographique avec une recherche avec le raccourci clavier « **G **». 
+On zoom ensuite dans le fond de carte sur la zone géographique qui nous intéresse. Ici nous choisirons la ville de Carcassonne. Il est également possible de se rendre sur une zone géographique avec une recherche avec le raccourci clavier « **G** ». 
 
 Un fois que vous trouvez la zone qui vous intéresse, utiliser le raccourci clavier « **E** » pour capturer la zone à l’écran.  
 Voici le résultat obtenu : 
