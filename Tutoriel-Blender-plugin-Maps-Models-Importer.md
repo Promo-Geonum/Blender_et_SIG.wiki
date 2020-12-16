@@ -38,14 +38,14 @@ Le debug mode est activé.
 
 Cliquez sur le raccourci google chrome paramétré en mode développer et un message apparait :
 
-<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357266-7386b700-3fae-11eb-8248-82188f068ec4.png"></div>
+<div align=center><img width="400" alt="img2" src="https://user-images.githubusercontent.com/57360765/102357266-7386b700-3fae-11eb-8248-82188f068ec4.png"></div>
 
 <div align=center>Figure 2 : Fenêtre pop-up chrome</div>
 
 Ce message indique que le raccourcis est fonctionnel.
 Copiez le nombre de la fenêtre et collez le dans RenderDoc. Pour cela, allez dans « file » --> « inject into process » --> copier le dans l’espace process.
 
-<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357287-77b2d480-3fae-11eb-85d7-12155774940e.png"></div>
+<div align=center><img width="00" alt="img3" src="https://user-images.githubusercontent.com/57360765/102357287-77b2d480-3fae-11eb-85d7-12155774940e.png"></div>
 
 <div align=center>Figure 3 : Fenêtre process</div>
 
@@ -53,7 +53,7 @@ Cliquez sur « chrome.exe » puis sur « inject ».
 Si l’ensemble des étapes ont été réalisé correctement, vous devez avoir le statut suivant :
 
 
-<div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357327-7d101f00-3fae-11eb-9d59-d2c7330b1904.png"></div>
+<div align=center><img width="400" alt="img4" src="https://user-images.githubusercontent.com/57360765/102357327-7d101f00-3fae-11eb-9d59-d2c7330b1904.png"></div>
 
 <div align=center>Figure 4 : Fenêtre statut</div>
 
@@ -125,7 +125,7 @@ Le résultat est le suivant :
 
 <div align=center><img width="800" alt="img1" src="https://user-images.githubusercontent.com/57360765/102357573-c19bba80-3fae-11eb-970b-5e20777abd84.png"></div>
 
-<div align=center>Figure 14 : Objet 3D avec texture/div>
+<div align=center>Figure 14 : Objet 3D avec texture</div>
 
 ## Étape 7 : exporter en FBX.
 Dans Blender : « fichier » --> « exporter » --> « FBX ».
