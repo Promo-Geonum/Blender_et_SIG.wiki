@@ -25,8 +25,8 @@ Une fois installer il faut la cocher le plugin :
 ## Étape 3 : créer un raccourci Google chrome paramétré en mode développer.
 
 Allez dans les dossiers du programme Google chrome (ex : C:\Program Files\Google\Chrome\Application).
-Créez un raccourci de l’exe Google chrome --> clic droit sur l’exe  créer un raccourci (il se crée sur votre bureau).
-Cliquez sur le raccourci  « propriétés »  modifiez la cible en mettant : « C:\Windows\System32\cmd.exe /c "SET RENDERDOC_HOOK_EGL=0 && START "" ^"C:\Program Files\Google\Chrome\Application\chrome.exe^" --disable-gpu-sandbox --gpu-startup-dialog" ».
+Créez un raccourci de l’exe Google chrome --> clic droit sur l’exe --> créer un raccourci (il se crée sur votre bureau).
+Cliquez sur le raccourci --> « propriétés » --> modifiez la cible en mettant : « C:\Windows\System32\cmd.exe /c "SET RENDERDOC_HOOK_EGL=0 && START "" ^"C:\Program Files\Google\Chrome\Application\chrome.exe^" --disable-gpu-sandbox --gpu-startup-dialog" ».
 Le debug mode est activé.
 
 ## Étape 4 : paramétrer RenderDoc et capturer la vue 3D.
