@@ -16,9 +16,10 @@ Ouvrez Blender, puis dans le menu _Edit_ -->_Preferences…_ -->_Add-ons_.
 
 Cliquer sur le bouton d’installation d’un nouveau plugin. 
 
-
-<img src="https://user-images.githubusercontent.com/57370094/102355645-72ed2100-3fac-11eb-9b77-0163c84aa905.PNG" align=center>
+<div align=center>
+<img src="https://user-images.githubusercontent.com/57370094/102355645-72ed2100-3fac-11eb-9b77-0163c84aa905.PNG">
 <div align=center>Figure 2 : Installation d'un nouveau plug-in</div>
+</div>
 
 Dans ce menu, rechercher l’emplacement du fichier ZIP BlenderGIS télécharger précédemment. Sélectionner le fichier ZIP, puis cliquer sur : 
 
