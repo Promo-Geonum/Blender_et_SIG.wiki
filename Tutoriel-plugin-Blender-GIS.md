@@ -28,7 +28,7 @@ Le plugin est ensuite prêt à être utiliser.
 ### Chargement du fond de carte : 
 Cliquer sur le nouvel onglet _GIS_ -->_Web geodata_ -->_Basemap_. 
 
-<img src="https://user-images.githubusercontent.com/57370094/102357335-7e414c00-3fae-11eb-9d62-422da79c8880.PNG" width="300" align="center">
+<img src="https://user-images.githubusercontent.com/57370094/102357335-7e414c00-3fae-11eb-9d62-422da79c8880.PNG" width="300">
 
 On sélectionne ensuite la source de la donnée que nous voulons récupérer ainsi que la couche. Dans ce tutoriel nous laisserons les valeurs par défaut : Source Google, Layer Satellite. 
 
@@ -39,3 +39,4 @@ On zoom ensuite dans le fond de carte sur la zone géographique qui nous intére
 Un fois que vous trouvez la zone qui vous intéresse, utiliser le raccourci clavier « **E** » pour capturer la zone à l’écran.  
 Voici le résultat obtenu : 
 
+<img src="https://user-images.githubusercontent.com/57370094/102357320-7bdef200-3fae-11eb-98b6-a0be0f70c126.PNG" align=center)
