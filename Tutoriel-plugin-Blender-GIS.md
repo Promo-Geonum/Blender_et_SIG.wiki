@@ -16,25 +16,26 @@ Ouvrez Blender, puis dans le menu _Edit_ -->_Preferences…_ -->_Add-ons_.
 
 Cliquer sur le bouton d’installation d’un nouveau plugin. 
 
-<div align=center>
 <img src="https://user-images.githubusercontent.com/57370094/102355645-72ed2100-3fac-11eb-9b77-0163c84aa905.PNG">
-<div align=center>Figure 2 : Installation d'un nouveau plug-in</div>
-</div>
+<div>Figure 2 : Installation d'un nouveau plug-in</div>
 
 Dans ce menu, rechercher l’emplacement du fichier ZIP BlenderGIS télécharger précédemment. Sélectionner le fichier ZIP, puis cliquer sur : 
 
 ![install addons](https://user-images.githubusercontent.com/57370094/102357341-7ed9e280-3fae-11eb-8837-e078673a3fc0.PNG)
 <div>Figure 3 : Install Add-ons</div>
 
+
 Ensuite n’oubliez pas d’activer le plugin en le cochant : 
 
 ![enableaddon](https://user-images.githubusercontent.com/57370094/102357319-7bdef200-3fae-11eb-8c69-383cd1caaaa3.PNG)
 <div>Figure 4 : Activation plug-in</div>
 
+
 En déroulant la petite flèche du plugin sur l’image ci-dessus, on accède aux propriétés du plugin. Dans ces propriétés, aller sur Basemaps, puis renseigner un fichier de stockage des fichiers temporaires.
 
 <img src="https://user-images.githubusercontent.com/57370094/102357306-797c9800-3fae-11eb-816f-227f2959aeac.PNG" width="300">
 <div>Figure 5 : Stockage des caches</div>
+
 
 Le plugin est ensuite prêt à être utiliser. 
 
@@ -45,10 +46,12 @@ Cliquer sur le nouvel onglet _GIS_ -->_Web geodata_ -->_Basemap_.
 <img src="https://user-images.githubusercontent.com/57370094/102357335-7e414c00-3fae-11eb-9d62-422da79c8880.PNG" width="300">
 <div>Figure 6 : Ajout de la basemap</div>
 
+
 On sélectionne ensuite la source de la donnée que nous voulons récupérer ainsi que la couche. Dans ce tutoriel nous laisserons les valeurs par défaut : Source Google, Layer Satellite. 
 
 <img src="https://user-images.githubusercontent.com/57370094/102357309-7a152e80-3fae-11eb-95a5-8892c5ef2720.PNG" width="300">
 <div>Figure 7 : paramètres de la basemap</div>
+
 
 On zoom ensuite dans le fond de carte sur la zone géographique qui nous intéresse. Ici nous choisirons la ville de Carcassonne. Il est également possible de se rendre sur une zone géographique avec une recherche avec le raccourci clavier « **G** ». 
 
