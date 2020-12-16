@@ -13,8 +13,10 @@ Ouvrez Blender, puis dans le menu _Edit_ -->_Preferences…_ -->_Add-ons_.
 
 Cliquer sur le bouton d’installation d’un nouveau plugin. ![install](https://user-images.githubusercontent.com/57370094/102355645-72ed2100-3fac-11eb-9b77-0163c84aa905.PNG)
 
-Dans ce menu, rechercher l’emplacement du fichier ZIP BlenderGIS télécharger précédemment. Sélectionner le fichier ZIP, puis cliquer sur : 
-Ensuite n’oubliez pas d’activer le plugin en le cochant : 
+Dans ce menu, rechercher l’emplacement du fichier ZIP BlenderGIS télécharger précédemment. Sélectionner le fichier ZIP, puis cliquer sur : ![install addons](https://user-images.githubusercontent.com/57370094/102357341-7ed9e280-3fae-11eb-8837-e078673a3fc0.PNG)
+
+Ensuite n’oubliez pas d’activer le plugin en le cochant : ![enableaddon](https://user-images.githubusercontent.com/57370094/102357319-7bdef200-3fae-11eb-8c69-383cd1caaaa3.PNG)
+
 En déroulant la petite flèche du plugin sur l’image ci-dessus, on accède aux propriétés du plugin. Dans ces propriétés, aller sur Basemaps, puis renseigner un fichier de stockage des fichiers temporaires.
 
 Le plugin est ensuite prêt à être utiliser. 
