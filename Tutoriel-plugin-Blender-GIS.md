@@ -21,13 +21,13 @@ Cliquer sur le bouton d’installation d’un nouveau plugin.
 
 Dans ce menu, rechercher l’emplacement du fichier ZIP BlenderGIS télécharger précédemment. Sélectionner le fichier ZIP, puis cliquer sur : 
 <div align=center>
-![install addons](https://user-images.githubusercontent.com/57370094/102357341-7ed9e280-3fae-11eb-8837-e078673a3fc0.PNG)
+<img src="https://user-images.githubusercontent.com/57370094/102357341-7ed9e280-3fae-11eb-8837-e078673a3fc0.PNG">
 <div align=center>Figure 3 : Install Add-ons</div></div>
 
 
 Ensuite n’oubliez pas d’activer le plugin en le cochant : 
 <div align=center>
-![enableaddon](https://user-images.githubusercontent.com/57370094/102357319-7bdef200-3fae-11eb-8c69-383cd1caaaa3.PNG)
+<img src"https://user-images.githubusercontent.com/57370094/102357319-7bdef200-3fae-11eb-8c69-383cd1caaaa3.PNG">
 <div align=center>Figure 4 : Activation plug-in</div></div>
 
 
