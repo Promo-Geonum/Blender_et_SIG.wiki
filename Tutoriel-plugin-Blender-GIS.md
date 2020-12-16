@@ -44,7 +44,30 @@ Voici le résultat obtenu :
 ### Chargement de l’élévation de la carte : 
 Il faut tout d’abord sélectionner le fond de carte, il doit être avec des contours orange.   
 Puis dans _GIS_ --> _Web geodata_ --> _Get elevation SRTM_.  
+
 <img src="https://user-images.githubusercontent.com/57370094/102357332-7e414c00-3fae-11eb-9df8-9db451d3e4e8.PNG" width="200">
+
 Choisissez ensuite la source de l’élévation. Nous choisirons ici celui par défaut : OpenTopography SRTM 30 m. Cliquer sur OK. 
+
 <img src="https://user-images.githubusercontent.com/57370094/102357295-78e40180-3fae-11eb-912a-d0ca30c3235f.PNG" width="200">
+
 Il en résulte que le fond de plan prend la forme de la topographie du terrain. 
+
+### Chargement des données OSM sur le fond de plan :
+Toujours avec le fond de carte sélectionné, on récupère les données OSM. 
+_GIS_ --> _Web Geodata_ --> _Get OSM_.  
+
+<img src="https://user-images.githubusercontent.com/57370094/102357329-7da8b580-3fae-11eb-9635-90cf75422b60.PNG" width="200">
+
+Dans le menu Get OSM, On sélectionne les éléments que l’on souhaite (ils passent de gris à bleu). On coche également Elévation from object qui permet d’extruder les objet sur la carte. 
+On laisse le reste par défaut, puis on clique sur OK. 
+
+<img src="https://user-images.githubusercontent.com/57370094/102357274-7681a780-3fae-11eb-9189-44e65c9861f2.PNG" width="200">
+
+Cette opération peut prendre un peu de temps. Dépendant également de la taille de la zone choisie. 
+On aboutit ensuite à une extraction de données contenant notre sélection à l’étape précédente.  Il est possible d’afficher ou non les couches grâce au panneau de gauche. 
+
+Voici le résultat obtenu à cette étape à Carcassonne : 
+
+<div align=center>
+<img src="https://user-images.githubusercontent.com/57370094/102357324-7d101f00-3fae-11eb-8ea1-a607f59c0aaf.PNG" width="400"></div>
