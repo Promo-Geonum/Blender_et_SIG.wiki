@@ -109,7 +109,7 @@ On sélectionne ensuite tous les toits : dans l’onglet _Select_ -->_Select Sim
 <img src="https://user-images.githubusercontent.com/57370094/102357277-771a3e00-3fae-11eb-80ec-d92e2721d2c4.PNG" width="200">
 <div align=center>Figure 15 : Sélection des toits</div></div>
 
-Dans le panneau de droite, on clique sur le pictogramme avec un terre rouge. C’est l’onglet d’édition de matériaux. Grace au bouton **+** on ajoute deux matériaux. Pour chaque nouveau matériau on clique sur « **New… ** ». On renomme le second en « toits » par un double clique. 
+Dans le panneau de droite, on clique sur le pictogramme avec un terre rouge. C’est l’onglet d’édition de matériaux. Grace au bouton **+** on ajoute deux matériaux. Pour chaque nouveau matériau on clique sur « **New** ». On renomme le second en « **toits** » par un double clique. 
 Avec la sélection des toits active, on sélectionne le matériau toit et on clique sur « **Assign** » ce qui va permettre d’assigner cette matière a cette sélection. 
 <div align=center>
 <img src="https://user-images.githubusercontent.com/57370094/102357265-7386b700-3fae-11eb-990e-56ff33bcce41.PNG" width="200">
@@ -149,7 +149,7 @@ Une fois ce bâtiment correctement placé, sélectionner dans le menu du haut av
 
 Déplacer vous ensuite à un endroit ou les bâtiment ne sont pas correctement placés à un autre endroit sur la carte. 
 
-Puis avec les raccourcis « **S** » pour agrandir/rétrécir et « R » pour orienter, ajuster la position des autres bâtiments par rapport à ce point d’ancrage. 
+Puis avec les raccourcis « **S** » pour agrandir/rétrécir et « **R** » pour orienter, ajuster la position des autres bâtiments par rapport à ce point d’ancrage. 
 
 Une fois cela fait, passer en mode « **Shade Editor** » sur l’écran de droite. 
 <div align=center>
