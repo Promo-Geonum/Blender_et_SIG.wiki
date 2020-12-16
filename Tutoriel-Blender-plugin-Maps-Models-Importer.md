@@ -22,4 +22,3 @@ Dans les préférences de Blender, il faut installer le plugin via « éditer »
 
 Une fois installer il faut la cocher le plugin :
 
-![](C:\Users\cleme\Documents\Cours Master 2\Geoinformatique_avancee\Blender tuto\word\media)
