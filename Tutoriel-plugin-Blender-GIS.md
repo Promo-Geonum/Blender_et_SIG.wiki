@@ -27,7 +27,8 @@ Le plugin est ensuite prêt à être utiliser.
 ## Utilisation de Blender GIS 
 ### Chargement du fond de carte : 
 Cliquer sur le nouvel onglet _GIS_ -->_Web geodata_ -->_Basemap_. 
-<img src="https://user-images.githubusercontent.com/57370094/102357335-7e414c00-3fae-11eb-9d62-422da79c8880.PNG" width="200">
+
+<img src="https://user-images.githubusercontent.com/57370094/102357335-7e414c00-3fae-11eb-9d62-422da79c8880.PNG" width="400" align="center">
 
 On sélectionne ensuite la source de la donnée que nous voulons récupérer ainsi que la couche. Dans ce tutoriel nous laisserons les valeurs par défaut : Source Google, Layer Satellite. 
 
