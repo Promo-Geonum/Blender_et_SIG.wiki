@@ -131,5 +131,5 @@ Dans cette nouvelle fenêtre choisissez votre image de texture (avec l’icône 
 Les toits possèdent maintenant la texture de l’image Google drapée.
 
 <div align=center>
-<img src="https://user-images.githubusercontent.com/57370094/102357246-6d90d600-3fae-11eb-9478-e48e48d8ba10.PNG" width="500"></div>
+<img src="https://user-images.githubusercontent.com/57370094/102357246-6d90d600-3fae-11eb-9478-e48e48d8ba10.PNG" width="800"></div>
 
