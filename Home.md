@@ -7,3 +7,20 @@ GitHub et Lien de téléchargement de BlenderGIS : https://github.com/domlysz/Bl
 ## Téléchargement du plugin 
 Premièrement il vous faut télécharger le fichier ZIP sur le lien ci-dessus. 
 Enregistrer le sur votre ordinateur à l’emplacement de votre choix. 
+
+## Ajout du plugin sous Blender 
+Ouvrez Blender, puis dans le menu Edit -->Preferences… -->Add-ons. 
+Cliquer sur le bouton d’installation d’un nouveau plugin. 
+Dans ce menu, rechercher l’emplacement du fichier ZIP BlenderGIS télécharger précédemment. Sélectionner le fichier ZIP, puis cliquer sur : 
+Ensuite n’oubliez pas d’activer le plugin en le cochant : 
+En déroulant la petite flèche du plugin sur l’image ci-dessus, on accède aux propriétés du plugin. Dans ces propriétés, aller sur Basemaps, puis renseigner un fichier de stockage des fichiers temporaires.
+Le plugin est ensuite prêt à être utiliser. 
+
+## Utilisation de Blender GIS 
+### Chargement du fond de carte : 
+Cliquer sur le nouvel onglet GIS -->Web geodata -->Basemap. 
+On sélectionne ensuite la source de la donnée que nous voulons récupérer ainsi que la couche. Dans ce tutoriel nous laisserons les valeurs par défaut : Source Google, Layer Satellite. 
+On zoom ensuite dans le fond de carte sur la zone géographique qui nous intéresse. Ici nous choisirons la ville de Carcassonne. Il est également possible de se rendre sur une zone géographique avec une recherche avec le raccourci clavier « G ». 
+Un fois que vous trouvez la zone qui vous intéresse, utiliser le raccourci clavier « E » pour capturer la zone à l’écran.  
+Voici le résultat obtenu : 
+
