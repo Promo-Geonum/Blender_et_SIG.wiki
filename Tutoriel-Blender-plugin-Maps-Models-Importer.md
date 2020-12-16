@@ -63,7 +63,7 @@ Dans Blender : cliquez sur « collection » --> « Sélectionnez objets » (cf. 
 Faites contrôle + J pour joindre ces tuiles. 
 Appuyez sur la touche « tab » pour passer en mode Edition.
 
-Faites un clic droit sur l’objet --> « fusionner vertices » --> « by distance »
+Faites un clic droit sur l’objet --> « fusionner vertices » --> « by distance ».
 Quittez le mode édition en appuyant sur la touche « tab ».
 Le résultat est le suivant :
 
