@@ -22,7 +22,7 @@ Ensuite n’oubliez pas d’activer le plugin en le cochant : ![enableaddon](htt
 
 En déroulant la petite flèche du plugin sur l’image ci-dessus, on accède aux propriétés du plugin. Dans ces propriétés, aller sur Basemaps, puis renseigner un fichier de stockage des fichiers temporaires.
 
-<img src="https://user-images.githubusercontent.com/57370094/102357306-797c9800-3fae-11eb-816f-227f2959aeac.PNG" width="500">
+<img src="https://user-images.githubusercontent.com/57370094/102357306-797c9800-3fae-11eb-816f-227f2959aeac.PNG" width="300">
 
 Le plugin est ensuite prêt à être utiliser. 
 
