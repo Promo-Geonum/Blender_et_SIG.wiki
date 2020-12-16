@@ -1,4 +1,4 @@
-# Tutoriel Blender GIS
+# Tutoriel sur le plugin Blender GIS afin d'extraire des données OSM et de les importer dans Blender
 
 ## Introduction 
 Ce tutoriel permet, à partir de Blender et du plugin BlenderGIS, de récupérer des données OSM afin de les ajouter à un modèle 3D en présentant les bâtiments et infrastructures en 3D sur une image aérienne. 
