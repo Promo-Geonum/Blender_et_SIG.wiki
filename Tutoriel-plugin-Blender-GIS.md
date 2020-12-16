@@ -104,7 +104,7 @@ Choisissez « **Export_google_sat_wm.** »
 Cela permet d’afficher le fond de plan. 
 
 <img src="https://user-images.githubusercontent.com/57370094/102357315-7aadc500-3fae-11eb-9348-a3e1bdae54b7.PNG" width="200">
-<img src="https://user-images.githubusercontent.com/57370094/102357270-74b7e400-3fae-11eb-9fa8-500835c199a1.PNG" width="200">
+<img src="https://user-images.githubusercontent.com/57370094/102357270-74b7e400-3fae-11eb-9fa8-500835c199a1.PNG" width="300">
 
 Les toits sont décalés par rapport au fond de plan il
 faut les replacés.  Pour cela faite un raccourci « **G** »
@@ -112,13 +112,23 @@ Puis déplacer un bâtiment au bon endroit par
 rapport au fond de plan. 
 
 Une fois ce bâtiment correctement placé, sélectionner dans le menu du haut avec une cible, l’outil 2D Cursor. Puis avec un « **ctrl+clique droit** » apposer le curseur sur le bâtiment correctement placé. 
+
+<img src="https://user-images.githubusercontent.com/57370094/102357298-78e40180-3fae-11eb-9679-e1d4a44b43f4.PNG" width="200">
+
 Déplacer vous ensuite à un endroit ou les bâtiment ne sont pas correctement placés à un autre endroit sur la carte. 
 
 Puis avec les raccourcis « **S** » pour agrandir/rétrécir et « R » pour orienter, ajuster la position des autres bâtiments par rapport à ce point d’ancrage. 
 
 Une fois cela fait, passer en mode « **Shade Editor** » sur l’écran de droite. 
 
+<img src="https://user-images.githubusercontent.com/57370094/102357286-77b2d480-3fae-11eb-8b60-784eccfd0108.PNG" width="200">
+
 Grace à un « **MAJ+A** » ajouter dans ce mode, une texture d’image avec l’outil de recherche. 
+
+<img src="https://user-images.githubusercontent.com/57370094/102357336-7ed9e280-3fae-11eb-9ce5-859e0a2b6cab.PNG" width="200">
+
 Dans cette nouvelle fenêtre choisissez votre image de texture (avec l’icône montagne). Connecter le rond jaune de couleur 
 Les toits possèdent maintenant la texture de l’image Google drapée.
+
+<img src="https://user-images.githubusercontent.com/57370094/102357246-6d90d600-3fae-11eb-9478-e48e48d8ba10.PNG" width="500">
 
