@@ -39,4 +39,4 @@ On zoom ensuite dans le fond de carte sur la zone géographique qui nous intére
 Un fois que vous trouvez la zone qui vous intéresse, utiliser le raccourci clavier « **E** » pour capturer la zone à l’écran.  
 Voici le résultat obtenu : 
 <div>
-<img src="https://user-images.githubusercontent.com/57370094/102357320-7bdef200-3fae-11eb-98b6-a0be0f70c126.PNG" align="center"></div>
+<img src="https://user-images.githubusercontent.com/57370094/102357320-7bdef200-3fae-11eb-98b6-a0be0f70c126.PNG" width="400" align="center"></div>
