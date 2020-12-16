@@ -67,6 +67,8 @@ On laisse le reste par défaut, puis on clique sur OK.
 Cette opération peut prendre un peu de temps. Dépendant également de la taille de la zone choisie. 
 On aboutit ensuite à une extraction de données contenant notre sélection à l’étape précédente.  Il est possible d’afficher ou non les couches grâce au panneau de gauche. 
 
+<img src="https://user-images.githubusercontent.com/57370094/102357303-797c9800-3fae-11eb-996a-547f8357212d.PNG" width="200">
+
 Voici le résultat obtenu à cette étape à Carcassonne : 
 
 <div align=center>
