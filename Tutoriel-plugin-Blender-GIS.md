@@ -27,7 +27,7 @@ Dans ce menu, rechercher l’emplacement du fichier ZIP BlenderGIS télécharger
 
 Ensuite n’oubliez pas d’activer le plugin en le cochant : 
 <div align=center>
-<img src"https://user-images.githubusercontent.com/57370094/102357319-7bdef200-3fae-11eb-8c69-383cd1caaaa3.PNG">
+<img src="https://user-images.githubusercontent.com/57370094/102357319-7bdef200-3fae-11eb-8c69-383cd1caaaa3.PNG">
 <div align=center>Figure 4 : Activation plug-in</div></div>
 
 
