@@ -130,5 +130,6 @@ Grace à un « **MAJ+A** » ajouter dans ce mode, une texture d’image avec l�
 Dans cette nouvelle fenêtre choisissez votre image de texture (avec l’icône montagne). Connecter le rond jaune de couleur 
 Les toits possèdent maintenant la texture de l’image Google drapée.
 
-<img src="https://user-images.githubusercontent.com/57370094/102357246-6d90d600-3fae-11eb-9478-e48e48d8ba10.PNG" width="500">
+<div align=center>
+<img src="https://user-images.githubusercontent.com/57370094/102357246-6d90d600-3fae-11eb-9478-e48e48d8ba10.PNG" width="500"></div>
 
