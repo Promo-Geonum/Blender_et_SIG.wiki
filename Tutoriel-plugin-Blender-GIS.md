@@ -28,9 +28,11 @@ Le plugin est ensuite prêt à être utiliser.
 ### Chargement du fond de carte : 
 Cliquer sur le nouvel onglet _GIS_ -->_Web geodata_ -->_Basemap_. 
 
-<img src="https://user-images.githubusercontent.com/57370094/102357335-7e414c00-3fae-11eb-9d62-422da79c8880.PNG" width="400" align="center">
+<img src="https://user-images.githubusercontent.com/57370094/102357335-7e414c00-3fae-11eb-9d62-422da79c8880.PNG" width="300" align="center">
 
 On sélectionne ensuite la source de la donnée que nous voulons récupérer ainsi que la couche. Dans ce tutoriel nous laisserons les valeurs par défaut : Source Google, Layer Satellite. 
+
+<img src="https://user-images.githubusercontent.com/57370094/102357309-7a152e80-3fae-11eb-95a5-8892c5ef2720.PNG" width="300">
 
 On zoom ensuite dans le fond de carte sur la zone géographique qui nous intéresse. Ici nous choisirons la ville de Carcassonne. Il est également possible de se rendre sur une zone géographique avec une recherche avec le raccourci clavier « **G** ». 
 
