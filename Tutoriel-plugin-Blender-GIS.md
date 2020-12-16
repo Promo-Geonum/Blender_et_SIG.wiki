@@ -73,3 +73,55 @@ Voici le résultat obtenu à cette étape à Carcassonne :
 
 <div align=center>
 <img src="https://user-images.githubusercontent.com/57370094/102357324-7d101f00-3fae-11eb-8ea1-a607f59c0aaf.PNG" width="400"></div>
+
+### Ajout de textures sur les bâtiments : 
+ Nous allons ensuite, à partir du fond de carte draper les textures sur les bâtiments. 
+Dans un premier temps il faut sélectionner les bâtiments en cliquant dessus : Ils apparaissent tous en orange. Puis on appuie sur « tabulation ».  Les arêtes des bâtiments s’affichent en noirs. C’est le mode Edition.
+On appuie ensuite sur « 3 ».  On passe en mode de sélection de faces. On clique sur un toit, il doit passer en orange claire. 
+On sélectionne ensuite tous les toits : dans l’onglet Select>Select Similar>Normal. 
+
+<img src="https://user-images.githubusercontent.com/57370094/102357277-771a3e00-3fae-11eb-80ec-d92e2721d2c4.PNG" width="200">
+
+Dans le panneau de droite, on clique sur le pictogramme avec un terre rouge. C’est l’onglet d’édition de matériaux. Grace au bouton + on ajoute deux matériaux. Pour chaque nouveau matériau on clique sur « New… ». On renomme le second en « toits » par un double clique. 
+Avec la sélection des toits active, on sélectionne le matériau toit et on clique sur « Assign » ce qui va permettre d’assigner cette matière a cette sélection. 
+
+<img src="https://user-images.githubusercontent.com/57370094/102357265-7386b700-3fae-11eb-990e-56ff33bcce41.PNG" width="200">
+
+On passe ensuite en vu nadirale. Soit avec le raccourci « 7 » ou en cliquant sur l’axe Z n bleu en haut à droite. 
+Faite le raccourci « U » puis « Project from view ». 
+
+<img src="https://user-images.githubusercontent.com/57370094/102357267-741f4d80-3fae-11eb-9b68-8d1d2dc5a9de.PNG" width="200">
+
+En bas à gauche, cocher le paramètre « Scale to bounds » qui aide à récupérer les textures de l’image. 
+
+ Effectuer un cliquer-glisser afin de dupliquer votre écran. Ce clique part de la droite du bouton option en haut à droite dans la partie grise et se déplace vers la gauche. 
+
+<img src=https://user-images.githubusercontent.com/57370094/102357313-7aadc500-3fae-11eb-8d1a-77e477b792eb.PNG" width="200">
+
+
+
+
+
+
+Basculer le volet de droite en mode « Edition UV »
+En haut à droite sélectionner l’icône montagne. 
+Choisissez « Export_google_sat_wm. » 
+Cela permet d’afficher le fond de plan. 
+
+
+Les toits sont décalés par rapport au fond de plan il
+faut les replacés.  Pour cela faite un raccourci « G »
+Puis déplacer un bâtiment au bon endroit par
+rapport au fond de plan. 
+
+Une fois ce bâtiment correctement placé, sélectionner dans le menu du haut avec une cible, l’outil 2D Cursor. Puis avec un « ctrl+clique droit » apposer le curseur sur le bâtiment correctement placé. 
+Déplacer vous ensuite à un endroit ou les bâtiment ne sont pas correctement placés à un autre endroit sur la carte. 
+
+Puis avec les raccourcis « S » pour agrandir/rétrécir et « R » pour orienter, ajuster la position des autres bâtiments par rapport à ce point d’ancrage. 
+
+Une fois cela fait, passer en mode « Shade Editor » sur l’écran de droite. 
+
+Grace à un « MAJ+A » ajouter dans ce mode, une texture d’image avec l’outil de recherche. 
+Dans cette nouvelle fenêtre choisissez votre image de texture (avec l’icône montagne). Connecter le rond jaune de couleur 
+Les toits possèdent maintenant la texture de l’image Google drapée.
+
