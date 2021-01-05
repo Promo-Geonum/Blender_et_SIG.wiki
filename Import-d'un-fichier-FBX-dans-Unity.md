@@ -6,6 +6,6 @@ Cliquez sur "Assets" --> "Import New Assets..." --> sélectionner le fichier FBX
 
 Et voilà !
 
-<div align=center><img width="400" alt="img1" src="https://user-images.githubusercontent.com/57360765/103675508-52e3c880-4f80-11eb-8713-4192acc9f9ff.png"></div>
+<div align=center><img width="300" alt="img1" src="https://user-images.githubusercontent.com/57360765/103675508-52e3c880-4f80-11eb-8713-4192acc9f9ff.png"></div>
 
 <div align=center>Figure 1 : Menu "Assets"</div>
