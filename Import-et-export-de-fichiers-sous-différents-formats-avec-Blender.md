@@ -9,18 +9,30 @@ Dans ce tutoriel, nous allons utiliser quelques outils Blender et le Add-On Blen
 ## 1.	Réglage des vues 
 
 Le pavé numérique est très pratique dans Blender pour régler facilement les vues. Sur les ordinateurs portables sans numpad, il est possible de l'émuler en utilisant Emulate Numpad selon le chéma suivant : Edit --> Préférence --> input --> Emulate Numpad 
-    
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103628406-3f643d80-4f3f-11eb-80c3-19e1be02e9e8.PNG" width="700">
+<div align=center>Figure 1 : Emulation étape 1</div></div>
+
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103629192-4e97bb00-4f40-11eb-9ad7-37abbe90ac96.PNG" width="500">
+<div align=center>Figure 2 : Emulation étape 2</div></div> 
+  
 ## 2.	Ajout du plugin BlenderGIS (_cf. tuto BlenderGIS_)
 
 ## 3.	Import des fichiers shp avec BlenderGIS
 
 Pour effectuer cette action, nous avons besoin d'une scène vide. Supprimez tous les objets de la scène de démarrage (Caméra, Cube et la lumière directionnelle). Pour cela, appuyez sur la touche [A] de votre clavier pour tout sélectionner --> clique droit sur cube + Delete
 
-![](https://user-images.githubusercontent.com/65822880/103628406-3f643d80-4f3f-11eb-80c3-19e1be02e9e8.PNG)
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103629197-4f305180-4f40-11eb-8a73-b12b9854f901.PNG" width="300">
+<div align=center>Figure 3 : Suppression des objets</div></div>
 
 On peut par la suite importer nos fichiers Shp : GIS --> Import --> Shapefile
 
-[_image_]
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103629198-4f305180-4f40-11eb-881e-886f7d11a1f1.PNG" width="300">
+<div align=center>Figure 4 : Import shp</div></div>
+
 
 Pour chaque objet (REM, Lyon et Terrain), on va :
 Supprimer les doubles sommets : 
@@ -32,13 +44,17 @@ Mise en cohérence des entités (elles doivent toujours pointer à l'extérieur 
 -	EDIT MODE [Tab] ; 
 -	Mise en cohérence [CTRL + N (normales à l'extérieur) et [CRTL + SHIFT + N (normales Inside)] 
 
-[_image_]
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103629199-4fc8e800-4f40-11eb-866c-769eba3d1ee7.PNG" width="500">
+<div align=center>Figure 5 : Mise en cohérence</div></div>
 
 ## 4.	Import image raster 
 
 GIS --> Import --> Georeferenced raster
 
-[_image_]
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103629187-4d668e00-4f40-11eb-873f-e07e4b61ac8b.PNG" width="500">
+<div align=center>Figure 6 : Import raster</div></div>
 
 ## 5.	Division des bâtiments
 
@@ -47,6 +63,10 @@ Il nous faut à présent diviser l’objet par partie libre (sur le modèle util
 -	Sélectionnez Tout [A] ; 
 -	Séparer [P] ; 
 -	By loose Parts ;
+
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103629191-4e97bb00-4f40-11eb-8ad1-12820f42b797.PNG" width="300">
+<div align=center>Figure 7 : Division par pièces libres</div></div>
 
 ## 6.	Déplacement des objets sélectionnés (Lyon) sur différentes couches 
 
