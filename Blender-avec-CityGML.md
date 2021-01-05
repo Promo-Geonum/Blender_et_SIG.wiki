@@ -53,4 +53,4 @@ Une fois les étapes précédentes effectuées, on peut aisément importer notre
 
 image 8a
 
-_NB : Il peut arriver que les polygones aient des trous une fois importés. Les polygones dans CityGML peuvent être créés par deux (ou plus) anneaux. Dans ce cas, la bague intérieure est interprétée comme vide et est soustraite de la bague extérieure. Rules_for_Validating_GML_Geometries_in_CityGML._
+_NB : Il peut arriver que les polygones aient des trous une fois importés. Les polygones dans CityGML peuvent être créés par deux (ou plus) anneaux. Dans ce cas, la bague intérieure est interprétée comme vide et est soustraite de la bague extérieure. https://en.wiki.quality.sig3d.org/index.php/Modeling_Guide_for_3D_Objects_-_Part_1:_Basics_(Rules_for_Validating_GML_Geometries_in_CityGML)#gml:Polygon_
