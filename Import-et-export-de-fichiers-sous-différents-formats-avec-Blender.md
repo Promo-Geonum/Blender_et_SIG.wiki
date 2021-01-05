@@ -58,8 +58,8 @@ GIS --> Import --> Georeferenced raster
 
 ## 5.	Division des bâtiments
 
-Il nous faut à présent diviser l’objet par partie libre (sur le modèle utilisé dans le tutoriel, il doit prendre environ 2 à 5 minutes) : 
--	EDIT MODE [Tab] ; 
+Il nous faut à présent diviser l’objet par partie libre (sur le modèle utilisé dans le tutoriel, il doit prendre environ 15 à 25 minutes) : 
+-	Basculez en mode édition [Tab] ; 
 -	Sélectionnez Tout [A] ; 
 -	Séparer [P] ; 
 -	By loose Parts ;
@@ -74,10 +74,11 @@ Il nous faut à présent diviser l’objet par partie libre (sur le modèle util
 -	Les objets de la hiérarchie sur le côté droit de l'interface utilisateur ; 
 -	Déplacer vers la couche [M] ; 
 -	Sélectionnez la deuxième couche [deuxième carré gris] ; 
+[image]
 
 ## 7.	Sauvegarde 
 
-A cette étape il est important d’enregistrer notre projet.
+A cette étape il est important d’enregistrer notre projet --> Shift + Ctrl + S
 
 ## 8.	Division par partie libre
 
