@@ -74,7 +74,10 @@ Il nous faut à présent diviser l’objet par partie libre (sur le modèle util
 -	Les objets de la hiérarchie sur le côté droit de l'interface utilisateur ; 
 -	Déplacer vers la couche [M] ; 
 -	Sélectionnez la deuxième couche [deuxième carré gris] ; 
-[image]
+
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103663043-f3ca8780-4f70-11eb-9c53-3eb5d2db6dec.PNG" width="300">
+<div align=center>Figure 8 : Déplacements d'objets</div></div>
 
 ## 7.	Sauvegarde 
 
@@ -84,7 +87,12 @@ A cette étape il est important d’enregistrer notre projet --> Shift + Ctrl + 
 
 La division par partie libre fonctionne bien si les géométries sont simples (comme dans le couche de Lyon). Pour les géométries complexes, il est préférable de diviser manuellement les bâtiments par sélection :
 -	en MODE ÉDITION [Tab] désélectionner le mode de découpage [deselect clipping mode]
--	sélectionnez un bâtiment [B] ; 
+-	sélectionnez un bâtiment [B] ;
+
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103663048-f4fbb480-4f70-11eb-9a57-8871706430de.PNG" width="500">
+<div align=center>Figure 9 : Sélection de batiments</div></div>
+ 
 -	Séparer [P] ; 
 -	Separate by Selection; 
 -	Changez les [normals] si nécessaire, dans certains cas nous devons le faire manuellement
@@ -95,8 +103,17 @@ La division par partie libre fonctionne bien si les géométries sont simples (c
 
 Pour sélectionner uniquement les objets portant le même nom, il faut 
 -	Basculer en mode édition [Tab] ; 
+
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103663045-f4631e00-4f70-11eb-8762-0ee9b57a0ed9.PNG" width="500">
+<div align=center>Figure 10 : Mode édition</div></div>
+
 -	Désélectionnez tout en utilisant [A] ; 
 -	Sélectionner un modèle dans la [Scene selection] en haut à droite de l'interface --> Lyon et REM
 -	Puis, File --> Export --> Wavefront (.obj)
+
+<div align=center>
+<img src="https://user-images.githubusercontent.com/65822880/103665038-3b521300-4f73-11eb-9297-50b0871b8aeb.PNG" width="200">
+<div align=center>Figure 11 : Export au format Wavefront (.obj)</div></div>
 
 _nb : Lors de l'export, nous devons utiliser "Objects as OBJ Groups" pour les bâtiments (Lyon et les couches REM), afin d'obtenir tous les bâtiments en tant qu'objets distincts_
