@@ -1,1 +1,3 @@
-Welcome to the Blender_et_SIG wiki!
+Welcome to the Blender et SIG wiki!
+
+On espère que ces tutos vous plairont !
