@@ -41,7 +41,7 @@ Nous pouvons mettre à l'échelle toute la géométrie importée pour être plus
 
 image 6a
 
-## Recalculer les clips de vue
+## 3. Recalculer les clips de vue
 
 Si vous travaillez sur de gros objets, il serait intéressant de changer les clips de vue. Les options peuvent recalculer ces clips en fonction de la taille des objets.
 
