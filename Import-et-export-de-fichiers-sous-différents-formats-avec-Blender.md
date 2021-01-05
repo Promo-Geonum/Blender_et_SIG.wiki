@@ -59,12 +59,23 @@ Il nous faut à présent diviser l’objet par partie libre (sur le modèle util
 
 A cette étape il est important d’enregistrer notre projet.
 
-## 8.	
+## 8.	Division par partie libre
 
-REM3857 : La division par partie libre fonctionne bien si les géométries sont simples (comme dans le couche de Lyon). Pour les géométries complexes, il est préférable de diviser manuellement les bâtiments par sélection :
+La division par partie libre fonctionne bien si les géométries sont simples (comme dans le couche de Lyon). Pour les géométries complexes, il est préférable de diviser manuellement les bâtiments par sélection :
 -	en MODE ÉDITION [Tab] désélectionner le mode de découpage [deselect clipping mode]
 -	sélectionnez un bâtiment [B] ; 
 -	Séparer [P] ; 
 -	Separate by Selection; 
--	Changez les normales si nécessaire, dans certains cas nous devons le faire manuellement
-•	Sélection par visages en mode édition [Tab] ; 
+-	Changez les [normals] si nécessaire, dans certains cas nous devons le faire manuellement
+-	Sélection par visages en mode édition [Tab] ; 
+-	Appuyez sur [N] pour ouvrir l'onglet des propriétés et dans [Mesh Display] sélectionnez [Normals].
+
+## 9.   Exporter les modèles (_exportation par nom_)
+
+Pour sélectionner uniquement les objets portant le même nom, il faut 
+-	Basculer en mode édition [Tab] ; 
+-	Désélectionnez tout en utilisant [A] ; 
+-	Sélectionner un modèle dans la [Scene selection] en haut à droite de l'interface --> Lyon et REM
+-	Puis, File --> Export --> Wavefront (.obj)
+
+_nb : Lors de l'export, nous devons utiliser "Objects as OBJ Groups" pour les bâtiments (Lyon et les couches REM), afin d'obtenir tous les bâtiments en tant qu'objets distincts_
