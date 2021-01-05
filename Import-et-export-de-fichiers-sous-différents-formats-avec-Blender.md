@@ -16,7 +16,7 @@ Le pavé numérique est très pratique dans Blender pour régler facilement les 
 
 Pour effectuer cette action, nous avons besoin d'une scène vide. Supprimez tous les objets de la scène de démarrage (Caméra, Cube et la lumière directionnelle). Pour cela, appuyez sur la touche [A] de votre clavier pour tout sélectionner --> clique droit sur cube + Delete
 
-[_image_]
+![](https://user-images.githubusercontent.com/65822880/103628406-3f643d80-4f3f-11eb-80c3-19e1be02e9e8.PNG)
 
 On peut par la suite importer nos fichiers Shp : GIS --> Import --> Shapefile
 
