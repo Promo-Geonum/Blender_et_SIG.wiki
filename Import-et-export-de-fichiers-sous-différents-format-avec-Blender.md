@@ -8,3 +8,4 @@ Dans ce tutoriel, nous allons utiliser quelques outils Blender et le Add-On Blen
 ## 1.	Réglage des vues 
 
 Le pavé numérique est très pratique dans Blender pour régler facilement les vues. Sur les ordinateurs portables sans numpad, il est possible de l'émuler en utilisant Emulate Numpad selon le chéma suivant : Edit --> Préférence --> input --> Emulate Numpad 
+    
